@@ -1,9 +1,9 @@
 # build and debug V8 in OSX
-# Preparation
+## Preparation
 follow https://github.com/v8/v8/wiki/Building-from-Source 
 
 1. install git
-2. install depot_tools
+2. install depot_tools   
 http://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html
 3. execute
 ```
@@ -12,7 +12,7 @@ fetch v8
 cd v8
 ```
 
-# build
+## build and compile
 follow https://github.com/v8/v8/wiki/Building%20with%20GN
 
 execute 
@@ -22,5 +22,8 @@ gn gen out.gn/foo --args='is_debug=true target_cpu="x64" v8_target_cpu="x64" v8_
 ninja -C out.gn/foo
 ```
 
+## IDE
+follow https://docs.google.com/document/d/1q3JkYNJhib3ni9QvNKIY_uarVxeVDiDi6teE5MbVIGQ
 
-# compile
+online browser
+https://cs.chromium.org/chromium/src/v8/
