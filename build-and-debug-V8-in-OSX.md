@@ -12,7 +12,7 @@ fetch v8
 cd v8
 ```
 
-## build and compile
+## Building and compiling
 follow https://github.com/v8/v8/wiki/Building%20with%20GN
 
 execute 
